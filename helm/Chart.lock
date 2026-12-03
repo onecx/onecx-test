@@ -4,9 +4,9 @@ dependencies:
   version: 0.4.0
 - name: onecx-test-operator
   repository: oci://ghcr.io/onecx/charts
-  version: 1.16.0-rc.8
+  version: 1.16.0-rc.9
 - name: onecx-test-oidc
   repository: oci://ghcr.io/onecx/charts
   version: 1.9.0-rc.9
-digest: sha256:9dbd31e7b18c803fbdf8f0a2adf69ccf29bbf916b3d4ee53f8b054694ae478ff
-generated: "2026-12-03T16:18:43.963358614Z"
+digest: sha256:a3ea827fe40d843e58833aba29e3cf48644f1a372576bfd16e86701d359b6150
+generated: "2026-12-03T16:45:12.220553965Z"
