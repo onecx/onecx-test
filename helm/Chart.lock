@@ -7,6 +7,6 @@ dependencies:
   version: 1.16.0-rc.11
 - name: onecx-test-oidc
   repository: oci://ghcr.io/onecx/charts
-  version: 1.9.0-rc.10
-digest: sha256:152355f82a7626f562db80e78e9729e0121b4c4a65c813bda0e99fa379465826
-generated: "2026-12-09T21:33:28.519405701Z"
+  version: 1.9.0-rc.11
+digest: sha256:9a404d35d12d8e8267c25603e6d107e9433d08b3305d6641c1340478732d1bfd
+generated: "2026-12-10T06:18:31.753233948Z"
